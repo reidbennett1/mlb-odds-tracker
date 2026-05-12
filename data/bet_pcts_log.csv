@@ -36446,3 +36446,39 @@ snapshot_dt,game_date,home_team,away_team,market,outcome,bet_pct,money_pct
 2026-05-10T23:20:00.000Z,2026-05-10,Kansas City Royals,Detroit Tigers,spread,away,44,25
 2026-05-10T23:20:00.000Z,2026-05-10,Kansas City Royals,Detroit Tigers,total,under,39,31
 2026-05-10T23:20:00.000Z,2026-05-10,Kansas City Royals,Detroit Tigers,total,over,61,69
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,moneyline,home,77,61
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,moneyline,away,23,39
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,spread,away,15,30
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,spread,home,85,70
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,total,over,83,80
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,total,under,17,20
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,moneyline,home,14,13
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,moneyline,away,86,87
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,spread,away,86,90
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,spread,home,14,10
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,total,under,15,11
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,total,over,85,89
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,moneyline,home,49,33
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,moneyline,away,51,67
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,spread,away,52,48
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,spread,home,48,52
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,total,under,28,34
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,total,over,72,66
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,moneyline,home,62,53
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,moneyline,away,38,47
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,spread,away,38,22
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,spread,home,62,78
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,total,under,19,20
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,total,over,81,80
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,moneyline,home,33,45
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,moneyline,away,67,55
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,spread,away,69,65
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,spread,home,31,35
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,total,over,75,85
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,total,under,25,15
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,moneyline,home,84,82
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,moneyline,away,16,18
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,spread,away,23,23
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,spread,home,77,77
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,total,over,62,61
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,total,under,38,39
