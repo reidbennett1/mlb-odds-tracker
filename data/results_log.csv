@@ -6413,13 +6413,34 @@ game_date,home_team,away_team,home_score,away_score,status,game_pk
 2026-05-10,Baltimore Orioles,Athletics,2,1,complete,287998
 2026-05-10,Boston Red Sox,Tampa Bay Rays,1,4,complete,287999
 2026-05-10,Toronto Blue Jays,Los Angeles Angels,1,6,complete,288000
-2026-05-10,Cleveland Guardians,Minnesota Twins,4,5,inprogress,288001
+2026-05-10,Cleveland Guardians,Minnesota Twins,4,5,complete,288001
 2026-05-10,Cincinnati Reds,Houston Astros,5,0,complete,288002
-2026-05-10,Milwaukee Brewers,New York Yankees,3,3,inprogress,288003
-2026-05-10,Chicago White Sox,Seattle Mariners,2,1,inprogress,288004
-2026-05-10,Texas Rangers,Chicago Cubs,1,0,inprogress,288005
-2026-05-10,San Francisco Giants,Pittsburgh Pirates,0,2,inprogress,288006
-2026-05-10,Arizona Diamondbacks,New York Mets,0,0,inprogress,288007
-2026-05-10,Los Angeles Dodgers,Atlanta Braves,0,0,inprogress,288008
-2026-05-10,San Diego Padres,St. Louis Cardinals,0,0,inprogress,288009
-2026-05-10,Kansas City Royals,Detroit Tigers,0,0,scheduled,288010
+2026-05-10,Milwaukee Brewers,New York Yankees,4,3,complete,288003
+2026-05-10,Chicago White Sox,Seattle Mariners,2,1,complete,288004
+2026-05-10,Texas Rangers,Chicago Cubs,3,0,complete,288005
+2026-05-10,San Francisco Giants,Pittsburgh Pirates,7,6,complete,288006
+2026-05-10,Arizona Diamondbacks,New York Mets,5,1,complete,288007
+2026-05-10,Los Angeles Dodgers,Atlanta Braves,2,7,complete,288008
+2026-05-10,San Diego Padres,St. Louis Cardinals,3,2,complete,288009
+2026-05-10,Kansas City Royals,Detroit Tigers,3,6,complete,288010
+2026-05-11,Cleveland Guardians,Los Angeles Angels,7,2,complete,288016
+2026-05-11,Baltimore Orioles,New York Yankees,3,2,complete,288017
+2026-05-11,Toronto Blue Jays,Tampa Bay Rays,5,8,complete,288018
+2026-05-11,Texas Rangers,Arizona Diamondbacks,0,1,complete,288019
+2026-05-11,Houston Astros,Seattle Mariners,1,3,complete,288020
+2026-05-11,Los Angeles Dodgers,San Francisco Giants,3,9,complete,288021
+2026-05-12,Cleveland Guardians,Los Angeles Angels,3,2,complete,288047
+2026-05-12,Baltimore Orioles,New York Yankees,2,6,complete,288048
+2026-05-12,Pittsburgh Pirates,Colorado Rockies,3,1,complete,288049
+2026-05-12,Cincinnati Reds,Washington Nationals,4,10,complete,288050
+2026-05-12,Boston Red Sox,Philadelphia Phillies,1,2,complete,288051
+2026-05-12,Toronto Blue Jays,Tampa Bay Rays,6,7,complete,288052
+2026-05-12,New York Mets,Detroit Tigers,10,2,complete,288053
+2026-05-12,Atlanta Braves,Chicago Cubs,5,2,complete,288054
+2026-05-12,Chicago White Sox,Kansas City Royals,6,5,complete,288055
+2026-05-12,Milwaukee Brewers,San Diego Padres,6,4,complete,288056
+2026-05-12,Minnesota Twins,Miami Marlins,3,0,complete,288057
+2026-05-12,Texas Rangers,Arizona Diamondbacks,7,4,complete,288058
+2026-05-12,Houston Astros,Seattle Mariners,2,10,complete,288059
+2026-05-12,Athletics,St. Louis Cardinals,4,6,complete,288060
+2026-05-12,Los Angeles Dodgers,San Francisco Giants,2,6,complete,288061
