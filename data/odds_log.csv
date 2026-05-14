@@ -38920,3 +38920,207 @@ snapshot_dt,game_date,home_team,away_team,market,outcome,price,point,commence_ti
 2026-05-10T23:20:00.000Z,2026-05-10,Kansas City Royals,Detroit Tigers,spread,home,163,-1.5,2026-05-10T23:20:00.000Z
 2026-05-10T23:20:00.000Z,2026-05-10,Kansas City Royals,Detroit Tigers,total,under,-110,8.5,2026-05-10T23:20:00.000Z
 2026-05-10T23:20:00.000Z,2026-05-10,Kansas City Royals,Detroit Tigers,total,over,-110,8.5,2026-05-10T23:20:00.000Z
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,moneyline,home,-175,,2026-05-11T22:10:00.000Z
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,moneyline,away,144,,2026-05-11T22:10:00.000Z
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,spread,away,-156,1.5,2026-05-11T22:10:00.000Z
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,spread,home,129,-1.5,2026-05-11T22:10:00.000Z
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,total,over,-110,7.5,2026-05-11T22:10:00.000Z
+2026-05-11T22:10:00.000Z,2026-05-11,Cleveland Guardians,Los Angeles Angels,total,under,-110,7.5,2026-05-11T22:10:00.000Z
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,moneyline,away,-149,,2026-05-11T22:35:00.000Z
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,moneyline,home,124,,2026-05-11T22:35:00.000Z
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,spread,home,-126,1.5,2026-05-11T22:35:00.000Z
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,spread,away,105,-1.5,2026-05-11T22:35:00.000Z
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,total,over,-110,9,2026-05-11T22:35:00.000Z
+2026-05-11T22:35:00.000Z,2026-05-11,Baltimore Orioles,New York Yankees,total,under,-110,9,2026-05-11T22:35:00.000Z
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,moneyline,home,-120,,2026-05-11T23:07:00.000Z
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,moneyline,away,100,,2026-05-11T23:07:00.000Z
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,spread,home,-207,1.5,2026-05-11T23:07:00.000Z
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,spread,away,167,-1.5,2026-05-11T23:07:00.000Z
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,total,over,-115,7,2026-05-11T23:07:00.000Z
+2026-05-11T23:07:00.000Z,2026-05-11,Toronto Blue Jays,Tampa Bay Rays,total,under,-105,7,2026-05-11T23:07:00.000Z
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,moneyline,home,-115,,2026-05-12T00:05:00.000Z
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,moneyline,away,-105,,2026-05-12T00:05:00.000Z
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,spread,home,-189,1.5,2026-05-12T00:05:00.000Z
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,spread,away,155,-1.5,2026-05-12T00:05:00.000Z
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,total,over,-108,8,2026-05-12T00:05:00.000Z
+2026-05-12T00:05:00.000Z,2026-05-11,Texas Rangers,Arizona Diamondbacks,total,under,-112,8,2026-05-12T00:05:00.000Z
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,moneyline,home,129,,2026-05-12T00:10:00.000Z
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,moneyline,away,-156,,2026-05-12T00:10:00.000Z
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,spread,away,109,-1.5,2026-05-12T00:10:00.000Z
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,spread,home,-131,1.5,2026-05-12T00:10:00.000Z
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,total,under,100,8.5,2026-05-12T00:10:00.000Z
+2026-05-12T00:10:00.000Z,2026-05-11,Houston Astros,Seattle Mariners,total,over,-120,8.5,2026-05-12T00:10:00.000Z
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,moneyline,away,157,,2026-05-12T02:10:00.000Z
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,moneyline,home,-192,,2026-05-12T02:10:00.000Z
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,spread,home,105,-1.5,2026-05-12T02:10:00.000Z
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,spread,away,-126,1.5,2026-05-12T02:10:00.000Z
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,total,under,-108,9,2026-05-12T02:10:00.000Z
+2026-05-12T02:10:00.000Z,2026-05-11,Los Angeles Dodgers,San Francisco Giants,total,over,-112,9,2026-05-12T02:10:00.000Z
+2026-05-12T22:10:00.000Z,2026-05-12,Cleveland Guardians,Los Angeles Angels,moneyline,home,-136,,2026-05-12T22:10:00.000Z
+2026-05-12T22:10:00.000Z,2026-05-12,Cleveland Guardians,Los Angeles Angels,moneyline,away,113,,2026-05-12T22:10:00.000Z
+2026-05-12T22:10:00.000Z,2026-05-12,Cleveland Guardians,Los Angeles Angels,spread,home,153,-1.5,2026-05-12T22:10:00.000Z
+2026-05-12T22:10:00.000Z,2026-05-12,Cleveland Guardians,Los Angeles Angels,spread,away,-186,1.5,2026-05-12T22:10:00.000Z
+2026-05-12T22:10:00.000Z,2026-05-12,Cleveland Guardians,Los Angeles Angels,total,under,-108,8.5,2026-05-12T22:10:00.000Z
+2026-05-12T22:10:00.000Z,2026-05-12,Cleveland Guardians,Los Angeles Angels,total,over,-112,8.5,2026-05-12T22:10:00.000Z
+2026-05-12T22:35:00.000Z,2026-05-12,Baltimore Orioles,New York Yankees,moneyline,away,-144,,2026-05-12T22:35:00.000Z
+2026-05-12T22:35:00.000Z,2026-05-12,Baltimore Orioles,New York Yankees,moneyline,home,119,,2026-05-12T22:35:00.000Z
+2026-05-12T22:35:00.000Z,2026-05-12,Baltimore Orioles,New York Yankees,spread,home,-136,1.5,2026-05-12T22:35:00.000Z
+2026-05-12T22:35:00.000Z,2026-05-12,Baltimore Orioles,New York Yankees,spread,away,113,-1.5,2026-05-12T22:35:00.000Z
+2026-05-12T22:35:00.000Z,2026-05-12,Baltimore Orioles,New York Yankees,total,under,-120,9,2026-05-12T22:35:00.000Z
+2026-05-12T22:35:00.000Z,2026-05-12,Baltimore Orioles,New York Yankees,total,over,100,9,2026-05-12T22:35:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Pittsburgh Pirates,Colorado Rockies,moneyline,home,-299,,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Pittsburgh Pirates,Colorado Rockies,moneyline,away,238,,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Pittsburgh Pirates,Colorado Rockies,spread,away,102,1.5,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Pittsburgh Pirates,Colorado Rockies,spread,home,-123,-1.5,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Pittsburgh Pirates,Colorado Rockies,total,under,-108,7.5,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Pittsburgh Pirates,Colorado Rockies,total,over,-112,7.5,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Cincinnati Reds,Washington Nationals,moneyline,home,-149,,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Cincinnati Reds,Washington Nationals,moneyline,away,124,,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Cincinnati Reds,Washington Nationals,spread,away,-163,1.5,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Cincinnati Reds,Washington Nationals,spread,home,135,-1.5,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Cincinnati Reds,Washington Nationals,total,over,-115,9.5,2026-05-12T22:40:00.000Z
+2026-05-12T22:40:00.000Z,2026-05-12,Cincinnati Reds,Washington Nationals,total,under,-105,9.5,2026-05-12T22:40:00.000Z
+2026-05-12T22:45:00.000Z,2026-05-12,Boston Red Sox,Philadelphia Phillies,moneyline,home,113,,2026-05-12T22:45:00.000Z
+2026-05-12T22:45:00.000Z,2026-05-12,Boston Red Sox,Philadelphia Phillies,moneyline,away,-136,,2026-05-12T22:45:00.000Z
+2026-05-12T22:45:00.000Z,2026-05-12,Boston Red Sox,Philadelphia Phillies,spread,away,123,-1.5,2026-05-12T22:45:00.000Z
+2026-05-12T22:45:00.000Z,2026-05-12,Boston Red Sox,Philadelphia Phillies,spread,home,-149,1.5,2026-05-12T22:45:00.000Z
+2026-05-12T22:45:00.000Z,2026-05-12,Boston Red Sox,Philadelphia Phillies,total,over,-115,8,2026-05-12T22:45:00.000Z
+2026-05-12T22:45:00.000Z,2026-05-12,Boston Red Sox,Philadelphia Phillies,total,under,-105,8,2026-05-12T22:45:00.000Z
+2026-05-12T23:07:00.000Z,2026-05-12,Toronto Blue Jays,Tampa Bay Rays,moneyline,home,-102,,2026-05-12T23:07:00.000Z
+2026-05-12T23:07:00.000Z,2026-05-12,Toronto Blue Jays,Tampa Bay Rays,moneyline,away,-118,,2026-05-12T23:07:00.000Z
+2026-05-12T23:07:00.000Z,2026-05-12,Toronto Blue Jays,Tampa Bay Rays,spread,away,141,-1.5,2026-05-12T23:07:00.000Z
+2026-05-12T23:07:00.000Z,2026-05-12,Toronto Blue Jays,Tampa Bay Rays,spread,home,-171,1.5,2026-05-12T23:07:00.000Z
+2026-05-12T23:07:00.000Z,2026-05-12,Toronto Blue Jays,Tampa Bay Rays,total,under,-110,8,2026-05-12T23:07:00.000Z
+2026-05-12T23:07:00.000Z,2026-05-12,Toronto Blue Jays,Tampa Bay Rays,total,over,-110,8,2026-05-12T23:07:00.000Z
+2026-05-12T23:10:00.000Z,2026-05-12,New York Mets,Detroit Tigers,moneyline,away,119,,2026-05-12T23:10:00.000Z
+2026-05-12T23:10:00.000Z,2026-05-12,New York Mets,Detroit Tigers,moneyline,home,-143,,2026-05-12T23:10:00.000Z
+2026-05-12T23:10:00.000Z,2026-05-12,New York Mets,Detroit Tigers,spread,away,-181,1.5,2026-05-12T23:10:00.000Z
+2026-05-12T23:10:00.000Z,2026-05-12,New York Mets,Detroit Tigers,spread,home,149,-1.5,2026-05-12T23:10:00.000Z
+2026-05-12T23:10:00.000Z,2026-05-12,New York Mets,Detroit Tigers,total,over,-105,7.5,2026-05-12T23:10:00.000Z
+2026-05-12T23:10:00.000Z,2026-05-12,New York Mets,Detroit Tigers,total,under,-115,7.5,2026-05-12T23:10:00.000Z
+2026-05-12T23:15:00.000Z,2026-05-12,Atlanta Braves,Chicago Cubs,moneyline,home,-122,,2026-05-12T23:15:00.000Z
+2026-05-12T23:15:00.000Z,2026-05-12,Atlanta Braves,Chicago Cubs,moneyline,away,102,,2026-05-12T23:15:00.000Z
+2026-05-12T23:15:00.000Z,2026-05-12,Atlanta Braves,Chicago Cubs,spread,away,154,-1.5,2026-05-12T23:15:00.000Z
+2026-05-12T23:15:00.000Z,2026-05-12,Atlanta Braves,Chicago Cubs,spread,home,-188,1.5,2026-05-12T23:15:00.000Z
+2026-05-12T23:15:00.000Z,2026-05-12,Atlanta Braves,Chicago Cubs,total,over,-115,8.5,2026-05-12T23:15:00.000Z
+2026-05-12T23:15:00.000Z,2026-05-12,Atlanta Braves,Chicago Cubs,total,under,-105,8.5,2026-05-12T23:15:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Chicago White Sox,Kansas City Royals,moneyline,home,-105,,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Chicago White Sox,Kansas City Royals,moneyline,away,-115,,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Chicago White Sox,Kansas City Royals,spread,home,-168,1.5,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Chicago White Sox,Kansas City Royals,spread,away,139,-1.5,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Chicago White Sox,Kansas City Royals,total,over,-119,9,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Chicago White Sox,Kansas City Royals,total,under,-101,9,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Milwaukee Brewers,San Diego Padres,moneyline,away,124,,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Milwaukee Brewers,San Diego Padres,moneyline,home,-149,,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Milwaukee Brewers,San Diego Padres,spread,home,141,-1.5,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Milwaukee Brewers,San Diego Padres,spread,away,-171,1.5,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Milwaukee Brewers,San Diego Padres,total,over,101,9,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Milwaukee Brewers,San Diego Padres,total,under,-122,9,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Minnesota Twins,Miami Marlins,moneyline,away,-115,,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Minnesota Twins,Miami Marlins,moneyline,home,-105,,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Minnesota Twins,Miami Marlins,spread,home,-159,1.5,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Minnesota Twins,Miami Marlins,spread,away,132,-1.5,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Minnesota Twins,Miami Marlins,total,over,-118,9,2026-05-12T23:40:00.000Z
+2026-05-12T23:40:00.000Z,2026-05-12,Minnesota Twins,Miami Marlins,total,under,-102,9,2026-05-12T23:40:00.000Z
+2026-05-13T00:05:00.000Z,2026-05-12,Texas Rangers,Arizona Diamondbacks,moneyline,home,-132,,2026-05-13T00:05:00.000Z
+2026-05-13T00:05:00.000Z,2026-05-12,Texas Rangers,Arizona Diamondbacks,moneyline,away,109,,2026-05-13T00:05:00.000Z
+2026-05-13T00:05:00.000Z,2026-05-12,Texas Rangers,Arizona Diamondbacks,spread,home,159,-1.5,2026-05-13T00:05:00.000Z
+2026-05-13T00:05:00.000Z,2026-05-12,Texas Rangers,Arizona Diamondbacks,spread,away,-193,1.5,2026-05-13T00:05:00.000Z
+2026-05-13T00:05:00.000Z,2026-05-12,Texas Rangers,Arizona Diamondbacks,total,under,-110,8,2026-05-13T00:05:00.000Z
+2026-05-13T00:05:00.000Z,2026-05-12,Texas Rangers,Arizona Diamondbacks,total,over,-110,8,2026-05-13T00:05:00.000Z
+2026-05-13T00:10:00.000Z,2026-05-12,Houston Astros,Seattle Mariners,moneyline,away,-180,,2026-05-13T00:10:00.000Z
+2026-05-13T00:10:00.000Z,2026-05-12,Houston Astros,Seattle Mariners,moneyline,home,148,,2026-05-13T00:10:00.000Z
+2026-05-13T00:10:00.000Z,2026-05-12,Houston Astros,Seattle Mariners,spread,away,-121,-1.5,2026-05-13T00:10:00.000Z
+2026-05-13T00:10:00.000Z,2026-05-12,Houston Astros,Seattle Mariners,spread,home,100,1.5,2026-05-13T00:10:00.000Z
+2026-05-13T00:10:00.000Z,2026-05-12,Houston Astros,Seattle Mariners,total,over,101,9,2026-05-13T00:10:00.000Z
+2026-05-13T00:10:00.000Z,2026-05-12,Houston Astros,Seattle Mariners,total,under,-121,9,2026-05-13T00:10:00.000Z
+2026-05-13T01:40:00.000Z,2026-05-12,Athletics,St. Louis Cardinals,moneyline,away,129,,2026-05-13T01:40:00.000Z
+2026-05-13T01:40:00.000Z,2026-05-12,Athletics,St. Louis Cardinals,moneyline,home,-156,,2026-05-13T01:40:00.000Z
+2026-05-13T01:40:00.000Z,2026-05-12,Athletics,St. Louis Cardinals,spread,away,-156,1.5,2026-05-13T01:40:00.000Z
+2026-05-13T01:40:00.000Z,2026-05-12,Athletics,St. Louis Cardinals,spread,home,129,-1.5,2026-05-13T01:40:00.000Z
+2026-05-13T01:40:00.000Z,2026-05-12,Athletics,St. Louis Cardinals,total,under,-110,10,2026-05-13T01:40:00.000Z
+2026-05-13T01:40:00.000Z,2026-05-12,Athletics,St. Louis Cardinals,total,over,-110,10,2026-05-13T01:40:00.000Z
+2026-05-13T02:10:00.000Z,2026-05-12,Los Angeles Dodgers,San Francisco Giants,moneyline,away,273,,2026-05-13T02:10:00.000Z
+2026-05-13T02:10:00.000Z,2026-05-12,Los Angeles Dodgers,San Francisco Giants,moneyline,home,-349,,2026-05-13T02:10:00.000Z
+2026-05-13T02:10:00.000Z,2026-05-12,Los Angeles Dodgers,San Francisco Giants,spread,away,129,1.5,2026-05-13T02:10:00.000Z
+2026-05-13T02:10:00.000Z,2026-05-12,Los Angeles Dodgers,San Francisco Giants,spread,home,-156,-1.5,2026-05-13T02:10:00.000Z
+2026-05-13T02:10:00.000Z,2026-05-12,Los Angeles Dodgers,San Francisco Giants,total,under,-115,8.5,2026-05-13T02:10:00.000Z
+2026-05-13T02:10:00.000Z,2026-05-12,Los Angeles Dodgers,San Francisco Giants,total,over,-105,8.5,2026-05-13T02:10:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Pittsburgh Pirates,Colorado Rockies,moneyline,away,153,,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Pittsburgh Pirates,Colorado Rockies,moneyline,home,-186,,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Pittsburgh Pirates,Colorado Rockies,spread,away,-132,1.5,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Pittsburgh Pirates,Colorado Rockies,spread,home,109,-1.5,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Pittsburgh Pirates,Colorado Rockies,total,over,-101,8.5,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Pittsburgh Pirates,Colorado Rockies,total,under,-119,8.5,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Cincinnati Reds,Washington Nationals,moneyline,home,-186,,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Cincinnati Reds,Washington Nationals,moneyline,away,153,,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Cincinnati Reds,Washington Nationals,spread,away,-136,1.5,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Cincinnati Reds,Washington Nationals,spread,home,113,-1.5,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Cincinnati Reds,Washington Nationals,total,under,-112,9.5,2026-05-13T22:40:00.000Z
+2026-05-13T22:40:00.000Z,2026-05-13,Cincinnati Reds,Washington Nationals,total,over,-107,9.5,2026-05-13T22:40:00.000Z
+2026-05-13T22:45:00.000Z,2026-05-13,Boston Red Sox,Philadelphia Phillies,moneyline,home,-131,,2026-05-13T22:45:00.000Z
+2026-05-13T22:45:00.000Z,2026-05-13,Boston Red Sox,Philadelphia Phillies,moneyline,away,108,,2026-05-13T22:45:00.000Z
+2026-05-13T22:45:00.000Z,2026-05-13,Boston Red Sox,Philadelphia Phillies,spread,away,-192,1.5,2026-05-13T22:45:00.000Z
+2026-05-13T22:45:00.000Z,2026-05-13,Boston Red Sox,Philadelphia Phillies,spread,home,157,-1.5,2026-05-13T22:45:00.000Z
+2026-05-13T22:45:00.000Z,2026-05-13,Boston Red Sox,Philadelphia Phillies,total,over,-110,9,2026-05-13T22:45:00.000Z
+2026-05-13T22:45:00.000Z,2026-05-13,Boston Red Sox,Philadelphia Phillies,total,under,-109,9,2026-05-13T22:45:00.000Z
+2026-05-13T23:07:00.000Z,2026-05-13,Toronto Blue Jays,Tampa Bay Rays,moneyline,away,124,,2026-05-13T23:07:00.000Z
+2026-05-13T23:07:00.000Z,2026-05-13,Toronto Blue Jays,Tampa Bay Rays,moneyline,home,-150,,2026-05-13T23:07:00.000Z
+2026-05-13T23:07:00.000Z,2026-05-13,Toronto Blue Jays,Tampa Bay Rays,spread,home,140,-1.5,2026-05-13T23:07:00.000Z
+2026-05-13T23:07:00.000Z,2026-05-13,Toronto Blue Jays,Tampa Bay Rays,spread,away,-170,1.5,2026-05-13T23:07:00.000Z
+2026-05-13T23:07:00.000Z,2026-05-13,Toronto Blue Jays,Tampa Bay Rays,total,under,-104,7.5,2026-05-13T23:07:00.000Z
+2026-05-13T23:07:00.000Z,2026-05-13,Toronto Blue Jays,Tampa Bay Rays,total,over,-116,7.5,2026-05-13T23:07:00.000Z
+2026-05-13T23:10:00.000Z,2026-05-13,New York Mets,Detroit Tigers,moneyline,home,-114,,2026-05-13T23:10:00.000Z
+2026-05-13T23:10:00.000Z,2026-05-13,New York Mets,Detroit Tigers,moneyline,away,-106,,2026-05-13T23:10:00.000Z
+2026-05-13T23:10:00.000Z,2026-05-13,New York Mets,Detroit Tigers,spread,away,146,-1.5,2026-05-13T23:10:00.000Z
+2026-05-13T23:10:00.000Z,2026-05-13,New York Mets,Detroit Tigers,spread,home,-177,1.5,2026-05-13T23:10:00.000Z
+2026-05-13T23:10:00.000Z,2026-05-13,New York Mets,Detroit Tigers,total,under,-114,8,2026-05-13T23:10:00.000Z
+2026-05-13T23:10:00.000Z,2026-05-13,New York Mets,Detroit Tigers,total,over,-106,8,2026-05-13T23:10:00.000Z
+2026-05-13T23:15:00.000Z,2026-05-13,Atlanta Braves,Chicago Cubs,moneyline,away,-130,,2026-05-13T23:15:00.000Z
+2026-05-13T23:15:00.000Z,2026-05-13,Atlanta Braves,Chicago Cubs,moneyline,home,108,,2026-05-13T23:15:00.000Z
+2026-05-13T23:15:00.000Z,2026-05-13,Atlanta Braves,Chicago Cubs,spread,home,-149,1.5,2026-05-13T23:15:00.000Z
+2026-05-13T23:15:00.000Z,2026-05-13,Atlanta Braves,Chicago Cubs,spread,away,124,-1.5,2026-05-13T23:15:00.000Z
+2026-05-13T23:15:00.000Z,2026-05-13,Atlanta Braves,Chicago Cubs,total,under,-105,8.5,2026-05-13T23:15:00.000Z
+2026-05-13T23:15:00.000Z,2026-05-13,Atlanta Braves,Chicago Cubs,total,over,-115,8.5,2026-05-13T23:15:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Minnesota Twins,Miami Marlins,moneyline,home,108,,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Minnesota Twins,Miami Marlins,moneyline,away,-130,,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Minnesota Twins,Miami Marlins,spread,away,128,-1.5,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Minnesota Twins,Miami Marlins,spread,home,-154,1.5,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Minnesota Twins,Miami Marlins,total,over,-122,8.5,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Minnesota Twins,Miami Marlins,total,under,101,8.5,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Chicago White Sox,Kansas City Royals,moneyline,home,-105,,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Chicago White Sox,Kansas City Royals,moneyline,away,-112,,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Chicago White Sox,Kansas City Royals,spread,home,-181,1.5,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Chicago White Sox,Kansas City Royals,spread,away,149,-1.5,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Chicago White Sox,Kansas City Royals,total,over,-110,8,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Chicago White Sox,Kansas City Royals,total,under,-110,8,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Milwaukee Brewers,San Diego Padres,moneyline,away,139,,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Milwaukee Brewers,San Diego Padres,moneyline,home,-168,,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Milwaukee Brewers,San Diego Padres,spread,away,-168,1.5,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Milwaukee Brewers,San Diego Padres,spread,home,139,-1.5,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Milwaukee Brewers,San Diego Padres,total,under,-123,7,2026-05-13T23:40:00.000Z
+2026-05-13T23:40:00.000Z,2026-05-13,Milwaukee Brewers,San Diego Padres,total,over,102,7,2026-05-13T23:40:00.000Z
+2026-05-14T00:05:00.000Z,2026-05-13,Texas Rangers,Arizona Diamondbacks,moneyline,home,-111,,2026-05-14T00:05:00.000Z
+2026-05-14T00:05:00.000Z,2026-05-13,Texas Rangers,Arizona Diamondbacks,moneyline,away,-109,,2026-05-14T00:05:00.000Z
+2026-05-14T00:05:00.000Z,2026-05-13,Texas Rangers,Arizona Diamondbacks,spread,home,-180,1.5,2026-05-14T00:05:00.000Z
+2026-05-14T00:05:00.000Z,2026-05-13,Texas Rangers,Arizona Diamondbacks,spread,away,148,-1.5,2026-05-14T00:05:00.000Z
+2026-05-14T00:05:00.000Z,2026-05-13,Texas Rangers,Arizona Diamondbacks,total,under,-108,8,2026-05-14T00:05:00.000Z
+2026-05-14T00:05:00.000Z,2026-05-13,Texas Rangers,Arizona Diamondbacks,total,over,-112,8,2026-05-14T00:05:00.000Z
+2026-05-14T00:10:00.000Z,2026-05-13,Houston Astros,Seattle Mariners,moneyline,home,108,,2026-05-14T00:10:00.000Z
+2026-05-14T00:10:00.000Z,2026-05-13,Houston Astros,Seattle Mariners,moneyline,away,-130,,2026-05-14T00:10:00.000Z
+2026-05-14T00:10:00.000Z,2026-05-13,Houston Astros,Seattle Mariners,spread,away,124,-1.5,2026-05-14T00:10:00.000Z
+2026-05-14T00:10:00.000Z,2026-05-13,Houston Astros,Seattle Mariners,spread,home,-149,1.5,2026-05-14T00:10:00.000Z
+2026-05-14T00:10:00.000Z,2026-05-13,Houston Astros,Seattle Mariners,total,over,-121,9,2026-05-14T00:10:00.000Z
+2026-05-14T00:10:00.000Z,2026-05-13,Houston Astros,Seattle Mariners,total,under,100,9,2026-05-14T00:10:00.000Z
+2026-05-14T01:40:00.000Z,2026-05-13,Athletics,St. Louis Cardinals,moneyline,home,-144,,2026-05-14T01:40:00.000Z
+2026-05-14T01:40:00.000Z,2026-05-13,Athletics,St. Louis Cardinals,moneyline,away,119,,2026-05-14T01:40:00.000Z
+2026-05-14T01:40:00.000Z,2026-05-13,Athletics,St. Louis Cardinals,spread,home,139,-1.5,2026-05-14T01:40:00.000Z
+2026-05-14T01:40:00.000Z,2026-05-13,Athletics,St. Louis Cardinals,spread,away,-168,1.5,2026-05-14T01:40:00.000Z
+2026-05-14T01:40:00.000Z,2026-05-13,Athletics,St. Louis Cardinals,total,under,-112,10,2026-05-14T01:40:00.000Z
+2026-05-14T01:40:00.000Z,2026-05-13,Athletics,St. Louis Cardinals,total,over,-108,10,2026-05-14T01:40:00.000Z
+2026-05-14T02:10:00.000Z,2026-05-13,Los Angeles Dodgers,San Francisco Giants,moneyline,home,-251,,2026-05-14T02:10:00.000Z
+2026-05-14T02:10:00.000Z,2026-05-13,Los Angeles Dodgers,San Francisco Giants,moneyline,away,202,,2026-05-14T02:10:00.000Z
+2026-05-14T02:10:00.000Z,2026-05-13,Los Angeles Dodgers,San Francisco Giants,spread,home,-114,-1.5,2026-05-14T02:10:00.000Z
+2026-05-14T02:10:00.000Z,2026-05-13,Los Angeles Dodgers,San Francisco Giants,spread,away,-106,1.5,2026-05-14T02:10:00.000Z
+2026-05-14T02:10:00.000Z,2026-05-13,Los Angeles Dodgers,San Francisco Giants,total,under,-106,7.5,2026-05-14T02:10:00.000Z
+2026-05-14T02:10:00.000Z,2026-05-13,Los Angeles Dodgers,San Francisco Giants,total,over,-114,7.5,2026-05-14T02:10:00.000Z
